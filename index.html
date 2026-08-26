@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f4"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Aliza — Your warm AI companion</title>
+</head><body>
+<div class="shell">
+<section id="landing" class="screen">
+  <div class="mark">✦</div><div class="eyebrow">Meet</div><h1>Aliza</h1>
+  <p class="lead">A friendly AI companion who remembers you, talks with you, and helps you shape your day.</p>
+  <button class="primary" id="start">Get started <span>→</span></button>
+  <div class="features">
+   <article><b>Aliza remembers me</b><span>Your name, goals and preferences stay with her.</span></article>
+   <article><b>Aliza talks to me</b><span>Natural, warm conversation whenever you need it.</span></article>
+   <article><b>Aliza helps me plan</b><span>A simple daily planner that actually fits your life.</span></article>
+   <article><b>Aliza reminds me</b><span>Gentle nudges for what you said you'd do.</span></article>
+  </div>
+  <button class="link" id="signin">Already with Aliza? <u>Sign in</u></button>
+</section>
+
+<section id="onboarding" class="screen hidden">
+ <div class="topline"><button class="back" data-back>←</button><span id="step">1 of 3</span></div>
+ <div class="onboard"><div class="mark small">✦</div><h2 id="qtitle">What should I call you?</h2><p id="qdesc">Let's make this personal.</p><input id="answer" autocomplete="name" placeholder="Your name"><button class="primary" id="next">Continue →</button></div>
+</section>
+
+<section id="app" class="hidden">
+<header><div><div class="eyebrow">Your companion</div><h3>Aliza</h3></div><button class="round" id="voice">🎙</button></header>
+<main id="chatPage" class="page active">
+ <div id="welcome" class="welcome"><div class="mark small">✦</div><h2>Hey<span id="userName"></span>. I'm Aliza.</h2><p>I'm here. What's on your mind?</p></div>
+ <div id="messages"></div>
+ <div class="composer"><button id="mic" class="round">🎤</button><textarea id="input" placeholder="Talk to Aliza…" rows="1"></textarea><button id="send" class="send">↑</button></div>
+</main>
+<main id="planPage" class="page"><h2>Today</h2><p>Shape your day with Aliza.</p><div class="add"><input id="task" placeholder="What do you want to get done?"><button id="addTask" class="primary">Add</button></div><div id="tasks"></div></main>
+<main id="memoryPage" class="page"><h2>What Aliza remembers</h2><p>Your saved preferences stay on this device.</p><div class="add"><input id="memory" placeholder="Something about you"><button id="addMemory" class="primary">Remember</button></div><div id="memories"></div></main>
+<nav><button data-page="chatPage" class="selected">Chat</button><button data-page="planPage">Plan</button><button data-page="memoryPage">Memory</button></nav>
+</section>
+</div>
+<script src="app.js"></script></body></html>
